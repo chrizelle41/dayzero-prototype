@@ -1,0 +1,72 @@
+{
+  "u001": {
+    "userId": "u001",
+    "weeks": [
+      {
+        "title": "Week 1 – Core Technical Foundations",
+        "days": [
+          { "day": 1, "focus": "Set up development environment", "taskIds": ["t001"] },
+          { "day": 2, "focus": "Configure database connection", "taskIds": ["t002"] },
+          { "day": 3, "focus": "Implement a basic API endpoint", "taskIds": ["t003"] },
+          { "day": 4, "focus": "Connect to internal API", "taskIds": ["t004"] },
+          { "day": 5, "focus": "Add logging and error handling", "taskIds": ["t005"] }
+        ]
+      },
+      {
+        "title": "Week 2 – Real Team Workflow Simulation",
+        "days": [
+          { "day": 6, "focus": "Implement feature from Jira ticket", "taskIds": ["t001"] },
+          { "day": 7, "focus": "Validation and service logic", "taskIds": ["t002"] },
+          { "day": 8, "focus": "Unit tests", "taskIds": ["t003"] },
+          { "day": 9, "focus": "CI/CD pipeline", "taskIds": ["t004"] },
+          { "day": 10, "focus": "Final integration", "taskIds": ["t005"] }
+        ]
+      }
+    ]
+  },
+  "u002": {
+    "userId": "u002",
+    "weeks": [
+      {
+        "title": "Week 1 – Core Technical Foundations",
+        "days": [
+          { "day": 1, "focus": "Set up development environment", "taskIds": ["t001"] },
+          { "day": 2, "focus": "Configure database connection", "taskIds": ["t002"] },
+          { "day": 3, "focus": "Implement a basic API endpoint", "taskIds": ["t003"] }
+        ]
+      },
+      {
+        "title": "Week 2 – Real Team Workflow Simulation",
+        "days": [
+          { "day": 6, "focus": "Implement feature from Jira ticket", "taskIds": ["t001"] },
+          { "day": 7, "focus": "Validation and service logic", "taskIds": ["t002"] }
+        ]
+      }
+    ]
+  },
+  "u003": {
+    "userId": "u003",
+    "weeks": [
+      {
+        "title": "Week 1 – Core Technical Foundations",
+        "days": [
+          { "day": 1, "focus": "Set up development environment", "taskIds": ["t001"] },
+          { "day": 2, "focus": "Configure database connection", "taskIds": ["t002"] },
+          { "day": 3, "focus": "Implement a basic API endpoint", "taskIds": ["t003"] },
+          { "day": 4, "focus": "Connect to internal API", "taskIds": ["t004"] },
+          { "day": 5, "focus": "Add logging and error handling", "taskIds": ["t005"] }
+        ]
+      },
+      {
+        "title": "Week 2 – Real Team Workflow Simulation",
+        "days": [
+          { "day": 6, "focus": "Implement feature from Jira ticket", "taskIds": ["t001"] },
+          { "day": 7, "focus": "Validation and service logic", "taskIds": ["t002"] },
+          { "day": 8, "focus": "Unit tests", "taskIds": ["t003"] },
+          { "day": 9, "focus": "CI/CD pipeline", "taskIds": ["t004"] },
+          { "day": 10, "focus": "Final integration", "taskIds": ["t005"] }
+        ]
+      }
+    ]
+  }
+}

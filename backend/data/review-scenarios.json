@@ -1,0 +1,22 @@
+{
+  "has-billingdbconnector": {
+    "status": "approved",
+    "feedback": "Excellent! You used BillingDBConnector correctly and followed the team's connection pattern. PR approved.",
+    "hints": []
+  },
+  "missing-error-handling": {
+    "status": "changes_requested",
+    "feedback": "Your logic works, but what happens if the connection fails? The team expects robust error handling.",
+    "hints": ["Add try-catch blocks", "Check for null connections", "Use InternalLogger for errors"]
+  },
+  "wrong-jdbc": {
+    "status": "changes_requested",
+    "feedback": "The team uses BillingDBConnector instead of raw JDBC. Please review internal docs on BillingDBConnector.",
+    "hints": ["Review internal docs on BillingDBConnector", "Import com.amdocs.billing.BillingDBConnector", "Replace DriverManager with BillingDBConnector.getInstance()"]
+  },
+  "default": {
+    "status": "approved",
+    "feedback": "Looks good. Keep following the team's patterns.",
+    "hints": []
+  }
+}

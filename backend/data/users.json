@@ -1,0 +1,9 @@
+[
+  { "id": "u001", "email": "intern1@amdocs.com", "name": "John Doe", "role": "intern" },
+  { "id": "u002", "email": "intern2@amdocs.com", "name": "Jane Smith", "role": "intern" },
+  { "id": "u003", "email": "intern3@amdocs.com", "name": "Alex Rivera", "role": "intern" },
+  { "id": "u004", "email": "intern4@amdocs.com", "name": "Sam Chen", "role": "intern" },
+  { "id": "u005", "email": "intern5@amdocs.com", "name": "Jordan Lee", "role": "intern" },
+  { "id": "m001", "email": "manager1@amdocs.com", "name": "Sarah Johnson", "role": "manager" },
+  { "id": "m002", "email": "manager2@amdocs.com", "name": "Mike Chen", "role": "manager" }
+]

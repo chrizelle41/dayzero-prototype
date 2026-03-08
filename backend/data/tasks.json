@@ -1,0 +1,46 @@
+[
+  {
+    "taskId": "t001",
+    "title": "Set up development environment",
+    "description": "Clone the GitHub repository and run the base application locally. Ensure Java and Maven are configured.",
+    "starterCode": "// TODO: Verify JAVA_HOME and run: mvn spring-boot:run",
+    "hints": ["Check JAVA_HOME", "Run mvn clean install", "Use application.properties for config"],
+    "estimatedTime": "1 hour"
+  },
+  {
+    "taskId": "t002",
+    "title": "Configure Database Connection",
+    "description": "Set up a connection to the billing database using the BillingDBConnector class. The team uses this instead of raw JDBC for better connection pooling and error handling.",
+    "starterCode": "public class DatabaseConfig {\n  // TODO: Implement connection using BillingDBConnector\n  public void init() {\n    \n  }\n}",
+    "hints": [
+      "Import com.amdocs.billing.BillingDBConnector",
+      "Check application.properties for credentials",
+      "Remember to close connections properly and use try-catch"
+    ],
+    "estimatedTime": "2 hours"
+  },
+  {
+    "taskId": "t003",
+    "title": "Implement a basic API endpoint",
+    "description": "Create a GET endpoint that returns a list of sample billing records. Use the team's standard response DTO.",
+    "starterCode": "// TODO: Add @RestController and @GetMapping\npublic class BillingController {\n  \n}",
+    "hints": ["Use @RestController", "Return List<BillingRecordDTO>", "Add proper error handling"],
+    "estimatedTime": "2 hours"
+  },
+  {
+    "taskId": "t004",
+    "title": "Connect to internal Billing API",
+    "description": "Call the Amdocs Billing API to fetch account data. Use BillingClient SDK, not raw REST.",
+    "starterCode": "// TODO: Use BillingClient to fetch account by ID",
+    "hints": ["Use BillingClient.getInstance()", "Check internal docs for auth", "Handle API errors"],
+    "estimatedTime": "3 hours"
+  },
+  {
+    "taskId": "t005",
+    "title": "Add logging and error handling",
+    "description": "Add the team's internal logging framework and wrap risky operations in try-catch with meaningful messages.",
+    "starterCode": "// TODO: Add InternalLogger and error handling",
+    "hints": ["Use InternalLogger.getLogger(this.getClass())", "Log at appropriate levels", "Don't swallow exceptions"],
+    "estimatedTime": "1.5 hours"
+  }
+]

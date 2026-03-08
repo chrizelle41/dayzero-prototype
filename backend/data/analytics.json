@@ -1,0 +1,87 @@
+{
+  "u001": {
+    "userId": "u001",
+    "name": "John Doe",
+    "tasksCompleted": 8,
+    "projectsCompleted": 1,
+    "averageIterations": 1.8,
+    "skillProfile": {
+      "Backend Development": 88,
+      "API Integration": 90,
+      "Database Management": 80,
+      "CI/CD Pipelines": 65,
+      "Error Handling": 85
+    },
+    "readinessScore": 82,
+    "strengths": ["Strong API development skills", "Good debugging ability", "Uses BillingDBConnector correctly"],
+    "improvements": ["CI/CD pipeline configuration", "More unit test coverage"]
+  },
+  "u002": {
+    "userId": "u002",
+    "name": "Jane Smith",
+    "tasksCompleted": 5,
+    "projectsCompleted": 0,
+    "averageIterations": 2.2,
+    "skillProfile": {
+      "Backend Development": 75,
+      "API Integration": 70,
+      "Database Management": 85,
+      "CI/CD Pipelines": 50,
+      "Error Handling": 78
+    },
+    "readinessScore": 68,
+    "strengths": ["Database setup and configuration", "Willing to iterate on feedback"],
+    "improvements": ["API integration patterns", "CI/CD basics"]
+  },
+  "u003": {
+    "userId": "u003",
+    "name": "Alex Rivera",
+    "tasksCompleted": 10,
+    "projectsCompleted": 2,
+    "averageIterations": 1.2,
+    "skillProfile": {
+      "Backend Development": 92,
+      "API Integration": 95,
+      "Database Management": 88,
+      "CI/CD Pipelines": 82,
+      "Error Handling": 90
+    },
+    "readinessScore": 91,
+    "strengths": ["Excellent API development", "Quick to adopt team patterns", "Strong error handling"],
+    "improvements": ["Minor: increase test coverage"]
+  },
+  "u004": {
+    "userId": "u004",
+    "name": "Sam Chen",
+    "tasksCompleted": 4,
+    "projectsCompleted": 0,
+    "averageIterations": 2.8,
+    "skillProfile": {
+      "Backend Development": 65,
+      "API Integration": 60,
+      "Database Management": 70,
+      "CI/CD Pipelines": 45,
+      "Error Handling": 62
+    },
+    "readinessScore": 58,
+    "strengths": ["Completes tasks with hints", "Good attitude"],
+    "improvements": ["BillingDBConnector usage", "Error handling", "CI/CD"]
+  },
+  "u005": {
+    "userId": "u005",
+    "name": "Jordan Lee",
+    "tasksCompleted": 7,
+    "projectsCompleted": 1,
+    "averageIterations": 2.0,
+    "skillProfile": {
+      "Backend Development": 82,
+      "API Integration": 85,
+      "Database Management": 78,
+      "CI/CD Pipelines": 70,
+      "Error Handling": 80
+    },
+    "readinessScore": 78,
+    "strengths": ["Solid backend fundamentals", "Good at following docs"],
+    "improvements": ["Faster first-time PR approval rate"]
+  }
+}
