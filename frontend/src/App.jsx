@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useCallback, useState } from 'react'
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
 import './App.css'
 import ProtectedLayout from './layouts/ProtectedLayout'
@@ -12,19 +12,27 @@ import TaskWorkspacePage from './pages/intern/TaskWorkspacePage'
 import TrainingPlanPage from './pages/intern/TrainingPlanPage'
 import { getInternProfileKey, getStorageJson } from './services/storage'
 import { getSession, removeSession, setSession } from './store/sessionStore'
+import LogoutOverlay from './components/LogoutOverlay'
 
 function App() {
   const [session, setActiveSession] = useState(() => getSession())
+
+  const [signingOut, setSigningOut] = useState(false)
 
   const handleLogin = (user) => {
     const nextSession = setSession(user)
     setActiveSession(nextSession)
   }
 
-  const handleLogout = () => {
+  // Step 1: show the overlay
+  const triggerLogout = () => setSigningOut(true)
+
+  // Step 2: overlay calls this once its animation finishes
+  const handleLogoutDone = useCallback(() => {
     removeSession()
     setActiveSession(null)
-  }
+    setSigningOut(false)
+  }, [])
 
   const internProfile = session?.role === 'intern' ? getStorageJson(getInternProfileKey(session.userId), null) : null
   const hasCareerInterests = Array.isArray(internProfile?.careerInterests) && internProfile.careerInterests.length > 0
@@ -43,6 +51,7 @@ function App() {
 
   return (
     <BrowserRouter>
+      {signingOut && <LogoutOverlay name={session?.name} onDone={handleLogoutDone} />}
       <Routes>
         <Route
           path="/login"
@@ -63,7 +72,7 @@ function App() {
           }
         />
 
-        <Route element={<ProtectedLayout session={session} role="intern" onLogout={handleLogout} />}>
+        <Route element={<ProtectedLayout session={session} role="intern" onLogout={triggerLogout} />}>
           <Route path="/intern/training-plan" element={<TrainingPlanPage session={session} />} />
           <Route path="/intern/dashboard" element={<InternDashboardPage session={session} />} />
           <Route path="/intern/tasks" element={<InternTasksPage session={session} />} />
@@ -71,7 +80,7 @@ function App() {
           <Route path="/intern/task-workspace" element={<TaskWorkspacePage session={session} />} />
         </Route>
 
-        <Route element={<ProtectedLayout session={session} role="manager" onLogout={handleLogout} />}>
+        <Route element={<ProtectedLayout session={session} role="manager" onLogout={triggerLogout} />}>
           <Route path="/admin/dashboard" element={<AdminDashboardPage />} />
         </Route>
 
