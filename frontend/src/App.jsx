@@ -49,8 +49,21 @@ function App() {
           element={session ? <Navigate to={defaultAuthedRoute} replace /> : <LoginPage onLogin={handleLogin} />}
         />
 
+        {/* Career selection is fullscreen – no sidebar/header */}
+        <Route
+          path="/intern/career-selection"
+          element={
+            !session ? (
+              <Navigate to="/login" replace />
+            ) : session.role !== 'intern' ? (
+              <Navigate to="/admin/dashboard" replace />
+            ) : (
+              <CareerSelectionPage session={session} />
+            )
+          }
+        />
+
         <Route element={<ProtectedLayout session={session} role="intern" onLogout={handleLogout} />}>
-          <Route path="/intern/career-selection" element={<CareerSelectionPage session={session} />} />
           <Route path="/intern/training-plan" element={<TrainingPlanPage session={session} />} />
           <Route path="/intern/dashboard" element={<InternDashboardPage session={session} />} />
           <Route path="/intern/tasks" element={<InternTasksPage session={session} />} />
